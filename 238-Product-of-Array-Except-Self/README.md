@@ -38,22 +38,6 @@ for (int i = numsSize - 1; i >= 0; i--) { // multiply by right products
 }
 ```
 
-## Approach
-
-`answer[i]` = (product of everything to the left of `i`) × (product of everything to the right of `i`).
-
-1. **Left pass:** walk forwards, writing the running product of all previous elements into `answer[i]`, then multiplying `nums[i]` into the running product. After this pass `answer[i]` holds the prefix product.
-2. **Right pass:** walk backwards with a second running product `suffix` holding the product of all elements after `i`. Multiply it into `answer[i]`.
-
-The output array itself stores the prefix products, so no extra arrays are needed — this is the "O(1) space" variant (the returned array is not counted).
-
-Division is deliberately avoided: it fails on zeros and is not allowed by the problem.
-
-## Complexity
-
-- **Time:** O(n) — two passes
-- **Space:** O(1) extra beyond the output array
-
 ## How to run
 
 ```bash

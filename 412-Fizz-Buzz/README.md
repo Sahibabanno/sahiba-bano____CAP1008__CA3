@@ -34,18 +34,6 @@ char** fizzBuzz(int n, int* returnSize) {
 }
 ```
 
-## Approach
-
-1. Allocate an array of `n` string pointers.
-2. Loop from `1` to `n`. Check divisibility by `15` **first** — that single check replaces `i % 3 == 0 && i % 5 == 0`.
-3. Otherwise check `3`, then `5`; the fallback case converts the number to a string with `snprintf`.
-4. Each string is allocated to exactly the size it needs (`"FizzBuzz"` needs 9 bytes including the `'\0'`, `"Fizz"`/`"Buzz"` need 5, and the numeric buffer is 16 bytes).
-
-## Complexity
-
-- **Time:** O(n)
-- **Space:** O(n) — one string per number, as required by the return type
-
 ## How to run
 
 ```bash

@@ -36,17 +36,6 @@ double* convertTemperature(double celsius, int* returnSize) {
 }
 ```
 
-## Approach
-
-1. The result always has two elements, so `*returnSize` is set to `2`.
-2. Allocate a `double` array of size 2 with `malloc` (LeetCode expects the function to own this memory).
-3. Apply the two conversion formulas directly and store them.
-
-## Complexity
-
-- **Time:** O(1)
-- **Space:** O(1) — only the two-element output array
-
 ## How to run
 
 ```bash

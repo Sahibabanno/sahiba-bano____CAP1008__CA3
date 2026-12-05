@@ -29,15 +29,6 @@ for (int i = 0; i < numsSize; i++) {
 }
 ```
 
-## Approach
-
-Allocate `2 * numsSize` integers and fill the array in a single pass: each element of `nums` is written once at its own index and once at the mirrored index `i + numsSize`. The result is set to `2 * numsSize`.
-
-## Complexity
-
-- **Time:** O(n)
-- **Space:** O(2n) — the returned array
-
 ## How to run
 
 ```bash

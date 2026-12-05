@@ -30,15 +30,6 @@ for (int i = 1; i < numsSize; i++) {
 }
 ```
 
-## Approach
-
-The first running sum is just the first element. Every later one is the previous running sum plus the current element, so a single left-to-right pass is enough — the result of the previous step is reused instead of re-adding from the start.
-
-## Complexity
-
-- **Time:** O(n)
-- **Space:** O(n) — the returned array
-
 ## How to run
 
 ```bash

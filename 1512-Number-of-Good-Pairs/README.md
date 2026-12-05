@@ -31,15 +31,6 @@ for (int i = 0; i < numsSize; i++) {
 }
 ```
 
-## Approach
-
-Check every unordered pair exactly once by starting the inner loop at `i + 1`, which automatically enforces `i < j` and avoids counting a pair twice. Compare the values and count matches. With `n <= 100` the O(n²) scan is instant.
-
-## Complexity
-
-- **Time:** O(n²)
-- **Space:** O(1)
-
 ## How to run
 
 ```bash

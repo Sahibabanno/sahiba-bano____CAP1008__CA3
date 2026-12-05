@@ -34,15 +34,6 @@ for (int i = 0; i < accountsSize; i++) {
 }
 ```
 
-## Approach
-
-For each row (customer), add every account balance in that row, then keep the largest sum seen so far. `accountsColSize[i]` gives the number of banks for customer `i`, so rows of different lengths are handled correctly. Since every balance is positive, `maxWealth` can start at `0`.
-
-## Complexity
-
-- **Time:** O(m × n) — every cell visited once
-- **Space:** O(1) extra
-
 ## How to run
 
 ```bash

@@ -31,15 +31,6 @@ for (int i = 1; i < pricesSize; i++) {
 }
 ```
 
-## Approach
-
-A single pass keeps two values: the **lowest price seen so far** (the best possible buying day up to `i`) and the **best profit seen so far**. For each day, the profit from selling today is `prices[i] - minPrice`; record it if it beats the best, then update the minimum. Because the minimum is always taken from an earlier day, the "buy before sell" rule is respected automatically.
-
-## Complexity
-
-- **Time:** O(n)
-- **Space:** O(1)
-
 ## How to run
 
 ```bash

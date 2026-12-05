@@ -33,17 +33,6 @@ while (left < right) {
 return true;
 ```
 
-## Approach
-
-Two pointers start at both ends and move inward. Each pointer first skips characters that are not letters or digits, so spaces and punctuation are ignored without building a filtered copy of the string. The two surviving characters are then compared case-insensitively with `tolower`. If any comparison fails the string is not a palindrome; if the pointers meet, it is.
-
-The `(unsigned char)` casts are important: `isalnum` and `tolower` require an `unsigned char` (or `EOF`), and passing a negative `char` is undefined behaviour.
-
-## Complexity
-
-- **Time:** O(n) — each character visited at most once
-- **Space:** O(1)
-
 ## How to run
 
 ```bash

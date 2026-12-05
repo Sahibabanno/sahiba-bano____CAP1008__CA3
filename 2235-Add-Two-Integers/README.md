@@ -28,15 +28,6 @@ int sum(int num1, int num2) {
 }
 ```
 
-## Approach
-
-Direct addition. The function receives the two numbers and returns their sum — no loop, no extra memory. LeetCode's harness handles reading the input and printing the result.
-
-## Complexity
-
-- **Time:** O(1)
-- **Space:** O(1)
-
 ## How to run
 
 ```bash

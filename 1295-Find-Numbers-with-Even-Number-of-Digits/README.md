@@ -32,15 +32,6 @@ while (val > 0) {
 if (digits % 2 == 0) evenCount++;
 ```
 
-## Approach
-
-For each number, repeatedly divide by `10` and count how many divisions it takes before the value reaches `0` — that is the digit count. If the count is even, increment the answer. The `val == 0` case is handled separately so a zero still counts as one digit.
-
-## Complexity
-
-- **Time:** O(n × d), where `d` is the number of digits (at most 6 here)
-- **Space:** O(1)
-
 ## How to run
 
 ```bash

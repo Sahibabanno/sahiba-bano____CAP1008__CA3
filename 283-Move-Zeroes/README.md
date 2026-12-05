@@ -34,17 +34,6 @@ while (writeIdx < numsSize) {
 }
 ```
 
-## Approach
-
-Two indices, one pass. `readIdx` walks the whole array; `writeIdx` marks the next slot for a non-zero value. Every non-zero value encountered is copied forward, which preserves the original order because values are written in the order they are read. After the pass, the remaining tail from `writeIdx` to the end is filled with zeros.
-
-Because the write index never runs ahead of the read index, nothing still needed is overwritten.
-
-## Complexity
-
-- **Time:** O(n)
-- **Space:** O(1) — done in place
-
 ## How to run
 
 ```bash

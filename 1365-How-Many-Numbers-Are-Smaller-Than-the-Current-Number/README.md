@@ -38,15 +38,6 @@ for (int i = 0; i < numsSize; i++) {
 }
 ```
 
-## Approach
-
-Brute force: for every element, scan the whole array and count elements that are smaller. The `j != i` check skips the element itself, and the comparison is strict (`<`) so equal values are not counted. With `n <= 500` this O(n²) solution is far below the time limit. A faster variant would sort a copy and use a lookup table, but it is not needed here.
-
-## Complexity
-
-- **Time:** O(n²)
-- **Space:** O(n) — the result array
-
 ## How to run
 
 ```bash
