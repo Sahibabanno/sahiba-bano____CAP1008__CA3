@@ -8,3 +8,7 @@ a.out
 # Editor / agent workspace
 .vscode/
 .freebuff/
+
+# Never commit credentials
+*.token
+token.txt
